@@ -4,7 +4,7 @@ Full Stack Developer with 2.5 years of experience at **Drevol Software**, based 
 
 ## What I've built
 
-- **Multi-store food-ordering platform** serving 40+ US stores, with POS/KDS, Stripe payments, real-time updates and Azure deployment.
+- **Production web applications** including POS and Stripe payment integrations, real-time features and Azure deployment.
 - **WhatsApp automation SaaS** — live at [whatsapp-automation-saas-frontend.vercel.app](https://whatsapp-automation-saas-frontend.vercel.app)
 - **HR chatbot** powered by RAG, ChromaDB and LLM APIs.
 
