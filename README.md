@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Musharraf Kapadwala
 
-<!--
-**Musharraf012/Musharraf012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer with 2.5 years of experience at **Drevol Software**, based in Vadodara, Gujarat, India. I build production web apps with React, Next.js, TypeScript, Node.js, Express and MongoDB.
 
-Here are some ideas to get you started:
+## What I've built
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Multi-store food-ordering platform** serving 40+ US stores, with POS/KDS, Stripe payments, real-time updates and Azure deployment.
+- **WhatsApp automation SaaS** — live at [whatsapp-automation-saas-frontend.vercel.app](https://whatsapp-automation-saas-frontend.vercel.app)
+- **HR chatbot** powered by RAG, ChromaDB and LLM APIs.
+
+## Stack
+
+React · Next.js · TypeScript · Redux · Tailwind CSS · Node.js · Express · MongoDB · REST APIs · Azure · CI/CD
+
+## Connect
+
+- Portfolio: [musharraf-black.vercel.app](https://musharraf-black.vercel.app)
+- LinkedIn: [linkedin.com/in/musharraf-kapadwala-31808420b](https://www.linkedin.com/in/musharraf-kapadwala-31808420b/)
